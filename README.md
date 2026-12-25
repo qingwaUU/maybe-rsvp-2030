@@ -20,5 +20,8 @@ python3 main.py
 cat /output/entry.txt
 ```
 
+Angle: no smart-appliance trope — just wedding etiquette finally
+monetizing the "maybe" RSVP, with the uncle seat as the refund price.
+
 No dependencies; Python 3 standard library only.
 Licensed under the MIT License; see `LICENSE`.
