@@ -1,4 +1,4 @@
-# Family Group Chat 2030
+# Decision Pending
 
 [![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 [![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/qingwaUU/maybe-rsvp-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard)
@@ -7,11 +7,12 @@
 Entry for the make.fun bounty [Funniest One-Line World Prediction for 2030](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0).
 
 `main.py` writes one funny yet eerily plausible prediction about everyday
-life in 2030 to `/output/entry.txt` (137 characters, within the
+life in 2030 to `/output/entry.txt` (152 characters, within the
 180-character gate):
 
-> By 2030, anyone who leaves the family group chat will be added back by
-> their mother before the "left the group" message finishes loading.
+> By 2030, grocery receipts will name the aisle where you hesitated
+> longest, and anything you picked up and put back will be listed as
+> 'decision pending.'
 
 Run it with:
 
@@ -20,9 +21,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-Angle: iteration two abandons the wedding-fee joke for pure family
-dynamics — escape from the group chat is futile because mother restores
-you faster than the app can announce your departure.
+Angle: iteration three drops the social-obligation jokes for a mundane
+institution with a mechanism that already exists. Loyalty tracking knows
+what you bought; the receipt of 2030 also knows what you almost bought,
+and files your indecision under a bland bureaucratic label.
 
 No dependencies; Python 3 standard library only.
 Licensed under the MIT License; see `LICENSE`.
